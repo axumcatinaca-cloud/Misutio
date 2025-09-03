@@ -1,0 +1,55 @@
+.beto {
+  display: block;
+  margin-left: auto;
+  margin-left: 30Spx; 
+  width: fit-content;
+  margin-top: -400px;  /* Sube la imagen (ajusta el valor) */
+}
+body {
+  color: white;
+  background-image: url(fondo.jpeg); 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  background-color: rgba(0,0,0,0.4);
+  background-blend-mode: darken;
+}
+body {
+  text-align: justify;       /* Justifica todo el texto */
+}
+
+p {
+  text-align: justify;       /* Asegura que los párrafos se justifiquen */
+  text-justify: inter-word;  /* Distribuye el espacio entre palabras */
+}
+body {
+  max-width: 800px;   /* Ancho máximo del texto */
+  margin: 0 auto;     /* Centra el contenido en la página */
+  text-align: justify;
+}
+.bus{
+    filter: drop-shadow(0 0 2px rgba(0,0,0,0.3));    
+}
+.xd2{
+    margin-top: 50px;
+    text-align: center;
+}
+body{
+    background: "beto.jpg";
+}
+h1{
+    text-align: center;
+}
+@media (max-width: 768px) {
+  body {
+    padding: 100px; /* Margen interno para móviles */
+    max-width: 100%; /* Que use todo el ancho disponible sin deformar */
+  }
+
+  .beto {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0; /* Ajusta si quieres que no suba tanto en móviles */
+    width: 90%; /* Hace que se adapte a pantallas pequeñas */
+  }
+}
